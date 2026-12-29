@@ -1,0 +1,27 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "discord-webhook-url"
+description = "Discord webhook credential URL"
+regex = '''https://(?:canary\.|ptb\.)?discord(?:app)?\.com/api/webhooks/[0-9]{10,}/[A-Za-z0-9_.-]{40,}'''
+
+[[rules]]
+id = "n8n-hardcoded-api-header"
+description = "Literal API key in exported n8n header"
+regex = '''(?i)"name"\s*:\s*"x-api-key"\s*,\s*"value"\s*:\s*"([A-Za-z0-9_+/=-]{24,})"'''
+secretGroup = 1
+
+[[rules]]
+id = "generic-api-key"
+[[rules.allowlists]]
+description = "SQL tactic label and mysqldump command option are not credentials"
+regexTarget = "secret"
+regexes = ['''(?i)^credential.{0,3}access$''', '''^--default-character-set=utf8mb4$''']
+
+[[rules.allowlists]]
+description = "Verified event_hash column of the synthetic incident seed row"
+condition = "AND"
+paths = ['''database[/\\]schema[/\\]02_seed_demo\.sql$''']
+regexTarget = "secret"
+regexes = ['''^c48e3d81fd8f0e031f2c34f892c4834da79c94991fbbba464a02d77043019943$''']

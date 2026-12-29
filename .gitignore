@@ -1,6 +1,5 @@
 # Local configuration and credentials
-.env
-.env.*
+.env*
 !.env.example
 !**/.env.example
 *.key
@@ -57,3 +56,12 @@ runtime-data/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local credentials and generated private key material
+.env*
+!.env.example
+*.key
+*-key.pem
+*.p12
+*.pfx
+.gitleaks-report*
