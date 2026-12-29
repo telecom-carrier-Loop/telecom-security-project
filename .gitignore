@@ -57,3 +57,9 @@ runtime-data/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local credential material
+.env*
+!.env.example
+*.key
+*-key.pem
