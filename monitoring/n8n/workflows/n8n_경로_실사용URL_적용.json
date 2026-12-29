@@ -4,7 +4,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://discord.com/api/webhooks/1561946800892543006/PWZqnmCGrlltwCJa7VyytSMuE3Xwpd3lPgwve88KMVduHUIEQWgUH_W17oMZZG0FtRch",
+        "url": "={{ $env.LOOP_DISCORD_WEBHOOK_URL }}",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={{ $json }}",
@@ -56,7 +56,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -251,7 +251,7 @@
           "parameters": [
             {
               "name": "X-API-KEY",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -283,7 +283,7 @@
           "parameters": [
             {
               "name": "X-API-KEY",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -423,7 +423,7 @@
           "parameters": [
             {
               "name": "X-API-KEY",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -454,7 +454,7 @@
           "parameters": [
             {
               "name": "X-API-KEY",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -486,7 +486,7 @@
           "parameters": [
             {
               "name": "X-API-KEY",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -534,7 +534,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -566,7 +566,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -598,7 +598,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -630,7 +630,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -662,7 +662,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -752,7 +752,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
@@ -784,7 +784,7 @@
           "parameters": [
             {
               "name": "X-API-Key",
-              "value": "0d407335238b40cbe72c980e160d21ac60cf216a3cc73f9546e52d32f97f23f2"
+              "value": "={{ $env.LOOP_SECURITY_API_KEY }}"
             },
             {
               "name": "Content-Type",
